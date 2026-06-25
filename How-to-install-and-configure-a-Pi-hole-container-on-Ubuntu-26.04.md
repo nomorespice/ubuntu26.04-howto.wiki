@@ -30,14 +30,9 @@ cd /opt/pihole
 services:
   pihole:
     hostname: HOSTNAME
+    network_mode: host
     container_name: pihole
     image: pihole/pihole:latest
-    ports:
-      - "53:53/tcp"
-      - "53:53/udp"
-      - "67:67/udp"
-      - "80:80/tcp"
-      - "443:443/tcp"
     environment:
       TZ: 'TIMEZONE'
       FTLCONF_webserver_api_password: 'PASSWORD'
