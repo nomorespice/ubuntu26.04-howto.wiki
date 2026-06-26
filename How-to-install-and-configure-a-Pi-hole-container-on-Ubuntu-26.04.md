@@ -1,7 +1,7 @@
 Pi-hole is a Linux network-level advertisement and Internet tracker blocking application which acts as a DNS sinkhole and optionally a DHCP server, intended for use on a private network. This procedure will guide you through the installation and configuration on a Ubuntu 26.04 server.
 
 > This document assumes that:
-> - you installed the Ubuntu 26.04 Operating System according to [How to install Ubuntu 26.04 Server via kickstart](https://github.com/nomorespice/ubuntu26.04-howto/wiki/How-to-install-Ubuntu-26.04-Server)
+> - you installed the Ubuntu 26.04 Operating System according to [How to install Ubuntu 26.04 Server](https://github.com/nomorespice/ubuntu26.04-howto/wiki/How-to-install-Ubuntu-26.04-Server)
 > - you are performing these tasks as root
 > - you are performing these tasks in order, as some tasks require others to be completed first
 
