@@ -11,7 +11,7 @@ Ubuntu 26.04 Server provides core operating system functions and capabilities fo
 > Be sure to choose your local time zone:
 
 ```bash
-/usr/bin/timedatectl set-timezone America/Denver
+/usr/bin/timedatectl set-timezone TIMEZONE
 ```
 
 ### Configure chrony
