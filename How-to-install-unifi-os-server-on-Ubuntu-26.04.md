@@ -21,8 +21,6 @@ export UOS_WEBUI_PORT="PORT"
 ```
 #### Download and install Unifi OS Server
 
-> Be sure to replace HOSTNAME, IPADDRESS and EMAIL for your environment
-
 ```bash
 /usr/bin/curl -sfL -o "${UOS_INSTALLER}" "https://fw-download.ubnt.com/data/unifi-os-server/b828-linux-x64-5.1.19-e38d0b0e-b462-403d-9861-f57f25772106.19-x64"
 
