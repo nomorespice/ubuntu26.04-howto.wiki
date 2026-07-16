@@ -50,11 +50,11 @@ EOT
 
 #### Configure and update Suricata
 
-> Be sure to replace IPADDRESS/SUBNET for your environment
+> Be sure to replace SUBNET/BITMASK for your environment
 
 ```bash
 /usr/bin/sed -i 's/    HOME_NET/    #HOME_NET/' /opt/suricata/etc/suricata.yaml
-/usr/bin/sed -i '/address-groups/ a \ \ \ \ HOME_NET: "[IPADDRESS\/SUBNET]"' /opt/suricata/etc/suricata.yaml
+/usr/bin/sed -i '/address-groups/ a \ \ \ \ HOME_NET: "[SUBNET\/BITMASK]"' /opt/suricata/etc/suricata.yaml
 
 /usr/bin/docker exec suricata suricata-update
 /usr/bin/docker exec suricata suricata-update enable-source et/open
