@@ -13,7 +13,7 @@ Suricata is a high performance, open source network analysis and threat detectio
 ### Setup Suricata container in docker
 
 > Create the compose yaml file
-> Be sure to replace TIMEZONE for your environment
+> Be sure to replace TIMEZONE and INTERFACE for your environment
 
 ```bash
 /usr/bin/mkdir /opt/suricata
@@ -38,7 +38,7 @@ services:
       - /opt/suricata/etc:/etc/suricata
       - /opt/suricata/log:/var/log/suricata
       - /opt/suricata/lib:/var/lib/suricata
-    command: ["-i", "enp1s0"]
+    command: ["-i", "INTERFACE"]
     restart: unless-stopped
 EOT
 ```
