@@ -119,8 +119,6 @@ EOT
 
 ### Setup Filebeat container in docker
 
-> Be sure to replace SUBNET/BITMASK for your environment
-
 ```bash
 /usr/bin/mkdir /opt/filebeat
 /usr/bin/mkdir /opt/filebeat/registry
