@@ -82,7 +82,7 @@ EOT
 
 #### Allow restricted indexes
 
-> Be sure to provide the elastic PASSWORD you created above
+> Be sure to provide the elastic EPASSWORD you created above
 
 ```bash
 /usr/bin/curl -X POST https://localhost:9200/_security/role/kibana_system_access \
