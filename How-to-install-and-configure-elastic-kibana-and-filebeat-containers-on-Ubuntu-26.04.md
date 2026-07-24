@@ -103,8 +103,7 @@ EOT
 
 #### Create a kibana user
 
-> Be sure to provide the elastic EPASSWORD you created above
-> Be sure to provide a kibana USERNAME, PASSWORD and FULL NAME
+> Be sure to provide the elastic EPASSWORD, kibana USERNAME, PASSWORD and FULL NAME
 
 ```bash
 /usr/bin/curl -X POST https://localhost:9200/_security/user/USERNAME \
