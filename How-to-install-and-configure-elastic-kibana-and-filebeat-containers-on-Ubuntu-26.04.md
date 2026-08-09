@@ -178,7 +178,10 @@ filebeat.inputs:
     id: syslog
     paths:
       - /var/log/syslog
-  
+
+setup.ilm.enabled: true
+setup.ilm.check_exists: false
+
 output.elasticsearch:
   hosts: ["https://doc.home.lcl:9200"]
   protocol: "https"
