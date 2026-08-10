@@ -168,7 +168,7 @@ curl -X POST https://localhost:9200/_security/api_key \
 
 #### Create the filebeat.yml configuration file
 
-> Be sure to replace the API key (created above) using ID:KEY format
+> Be sure to replace the HOSTNAME and the API key (created above) using ID:KEY format
 
 ```bash
 /usr/bin/cat <<\EOT >/opt/filebeat/filebeat.yml
@@ -183,7 +183,7 @@ setup.ilm.enabled: true
 setup.ilm.check_exists: false
 
 output.elasticsearch:
-  hosts: ["https://doc.home.lcl:9200"]
+  hosts: ["https://HOSTNAME:9200"]
   protocol: "https"
   ssl.verification_mode: none
   api_key: "ID:KEY"
