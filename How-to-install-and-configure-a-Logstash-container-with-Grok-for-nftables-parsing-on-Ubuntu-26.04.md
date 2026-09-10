@@ -1,4 +1,4 @@
-Logstash ingests, transforms, and ships data from various sources to your favorite "stash." Learn how to use Logstash inputs, filters, outputs, plugins, and modules with the Elastic Stack. These procedures will guide you through the installation and configuration on a Ubuntu 26.04 server.
+Logstash ingests, transforms, and ships data from various sources to your favorite "stash." These procedures will guide you through the installation and configuration on a Ubuntu 26.04 server.
 
 > This document assumes that:
 > - you installed the Ubuntu 26.04 Operating System according to [How to install Ubuntu 26.04 Server](https://github.com/nomorespice/ubuntu26.04-howto/wiki/How-to-install-Ubuntu-26.04-Server)
