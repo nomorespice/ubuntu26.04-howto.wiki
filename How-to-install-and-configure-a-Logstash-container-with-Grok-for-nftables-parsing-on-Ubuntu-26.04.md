@@ -30,7 +30,7 @@ EOT
 
 > Be sure to provide your Elastic server HOSTNAME, user ELASTICUSER and password PASSWORD
 
-```
+```bash
 /usr/bin/cat <<\EOT >/opt/logstash/pipeline/logstash.conf
 input {
   beats {
@@ -74,7 +74,7 @@ EOT
 
 > Be sure to provide your nftables log file location NFTABLES, Elastic server HOSTNAME, user ELASTICUSER and password PASSWORD
 
-```
+```bash
 /usr/bin/cat <<\EOT >/opt/filebeat/filebeat.yml
 filebeat.inputs:
   - type: filestream
