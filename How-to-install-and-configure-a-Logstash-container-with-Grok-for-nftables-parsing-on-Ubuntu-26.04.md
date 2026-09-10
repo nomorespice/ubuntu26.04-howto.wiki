@@ -73,6 +73,8 @@ EOT
 #### Modify your Filebeat configuration for use with Logstash
 
 > Be sure to provide your nftables log file location NFTABLES, Elastic server HOSTNAME, user ELASTICUSER and password PASSWORD
+> Also ensure you updated the volume parameter within the filebeat compose file to enable access to your NFTABLE log file: 
+> example:  - /var/log/nftables:/var/log/nftables:ro
 
 ```bash
 /usr/bin/cat <<\EOT >/opt/filebeat/filebeat.yml
