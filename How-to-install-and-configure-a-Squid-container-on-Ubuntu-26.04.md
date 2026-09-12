@@ -39,7 +39,8 @@ EOT
 ```
 #### Configure Squid
 
-> Be sure to replace HOSTNAME, IPADDRESS and EMAIL for your environment
+> Be sure to replace HOSTNAME and EMAIL for your environment
+>> Also replace NETWORK with your allowed internal network
 
 ```bash
 /bin/cat << EOT >/opt/squid/conf/squid.conf
@@ -55,7 +56,7 @@ refresh_pattern ^gopher:        1440    0%      1440
 refresh_pattern -i (/cgi-bin/|\?) 0     0%      0
 refresh_pattern .               0       20%     4320
 #
-acl internal src IPADDRESS
+acl internal src NETWORK
 http_access allow internal
 http_access deny all
 always_direct allow all
